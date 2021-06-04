@@ -6,6 +6,9 @@
 * [Can it split tokens other than XTZ?](#Q-Can-it-split-tokens-other-than-XTZ)
 * [Can a collab contract be applied to already minted pieces?](#Q-Can-a-collab-contract-be-applied-to-already-minted-pieces)
 * [Can changes to collaborators and shares be made after creating the contract?](#Q-Can-changes-to-collaborators-and-shares-be-made-after-creating-the-contract)
+* [Will collab OBJKTs appear under each collaborator's profile?](#Q-Will-collab-OBJKTs-appear-under-each-collaborator-profile)
+* [Can any of the collaborators mint collab OBJKTs under the collab contract?](#Q-Can-any-of-the-collaborators-mint-collab-OBJKTs-under-the-collab-contract)
+
 ***
 
 ### Q: What does the collab contract do?
@@ -31,3 +34,11 @@ A: Not quite. You can transfer existing OBJKTs to a collab contract's address, a
 ### Q: Can changes to collaborators and shares be made after creating the contract?
 
 A: Not at the moment, but this is something that will be considered in future versions.
+
+### Q: Will collab OBJKTs appear under each collaborator profile?
+
+A: Not at the moment. This is something we are considering for a future version, when more advanced permission controls are in place. For now the OBJKT will only appear under the profile of the collab contract's address. You may advertise it on your social media channels in order to raise awareness to it and at the same time confirm that you consented to that particular collaborative work.
+
+### Q: Can any of the collaborators mint collab OBJKTs under the collab contract?
+
+A: Not at the moment. Currently only the contract's _manager_ can mint. This is something that will likely change in future versions.
