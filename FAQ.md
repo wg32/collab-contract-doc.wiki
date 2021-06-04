@@ -4,9 +4,8 @@
 * [What are collaborator shares?](#Q-What-are-collaborator-shares)
 * [Does it work for secondary market sales too?](#Q-Does-it-work-for-secondary-market-sales-too)
 * [Can it split tokens other than XTZ?](#Q-Can-it-split-tokens-other-than-XTZ)
-* [Can a collab contract be applied to already minted pieces?](#Can-a-collab-contract-be-applied-to-already-minted-pieces)
-* [Can collaborators and allocated shares be changed after creating the contract?](#Can-collaborators-and-allocated-shares-be-changed-after-creating-the-contract)
-
+* [Can a collab contract be applied to already minted pieces?](#Q-Can-a-collab-contract-be-applied-to-already-minted-pieces)
+* [Can changes to collaborators and shares be made after creating the contract?](#Q-Can-changes-to-collaborators-and-shares-be-made-after-creating-the-contract)
 ***
 
 ### Q: What does the collab contract do?
@@ -29,6 +28,6 @@ A: Currently only XTZ is tested and supported, but in the future it might also w
 
 A: Not quite. You can transfer existing OBJKTs to a collab contract's address, and these can be manually swapped and sold. The sale revenues will be split among the contract collaborators, however any secondary market royalties are still only paid to the original minter, and hence not available to the collab contract for splitting.
 
-### Q: Can collaborators and allocated shares be changed after creating the contract?
+### Q: Can changes to collaborators and shares be made after creating the contract?
 
 A: Not at the moment, but this is something that will be considered in future versions.
