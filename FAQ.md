@@ -2,6 +2,7 @@
 
 * [What does the collab contract do?](#Q-What-does-the-collab-contract-do)
 * [What are collaborator shares?](#Q-What-are-collaborator-shares)
+* [Is there a limit to the number of collaborators in a collab contract?](#Q-Is-there-a-limit-to-the-number-of-collaborators-in-a-collab-contract)
 * [Does it work for secondary market sales too?](#Q-Does-it-work-for-secondary-market-sales-too)
 * [Can it split tokens other than XTZ?](#Q-Can-it-split-tokens-other-than-XTZ)
 * [Can a collab contract be applied to already minted pieces?](#Q-Can-a-collab-contract-be-applied-to-already-minted-pieces)
@@ -21,6 +22,10 @@ A: The collab contract automatically splits any revenue made from sales of an OB
 ### Q: What are collaborator shares?
 
 A: Each collaborator receives a share of the payments relative to the shares defined on the contract. For example, if a contract has 4 collaborators (A, B, C, and D), they could have their shares equally distributed (25% each) or not (A: 50%, B: 30%, C: 10%, D: 10% or any arbitrary distribution).
+
+### Q: Is there a limit to the number of collaborators in a collab contract?
+
+A: There is no hard-limit, but we have not yet tested a contract with more than 10 collaborators. Larger contracts may run into Tezos gas or storage limits. We will update this when we have more concrete data on this topic.
 
 ### Q: Does it work for secondary market royalties too?
 
